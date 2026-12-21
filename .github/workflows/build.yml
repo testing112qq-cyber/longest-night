@@ -10,10 +10,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          curl -sf -o /tmp/p.tgz https://d2ol7oe51mr4n9.cloudfront.net/user_3LufYboOyLZ88cndK0G1HRshPKQ/b94bdf65-ea10-4a98-a5e6-75a32acf18ec.txt
-          echo "c1df7e42e96ba1e61899be8fc586320302f1256848eb620ef70597d78faf346a  /tmp/p.tgz" | sha256sum -c
+          curl -sf -o /tmp/p.tgz https://d2ol7oe51mr4n9.cloudfront.net/user_3LufYboOyLZ88cndK0G1HRshPKQ/3d42f0d2-2435-42c7-a1dc-407b806538c2.txt
+          echo "6be20eac5bcd27c43fe3391a257ebed2896ec1faf7b144602f77fc2d10c72ba7  /tmp/p.tgz" | sha256sum -c
           tar xzf /tmp/p.tgz
-          git rm -q --ignore-unmatch cover.jpg
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html cover2.jpg
