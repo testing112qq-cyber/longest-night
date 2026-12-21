@@ -10,8 +10,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          curl -sf -o /tmp/p.tgz https://d2ol7oe51mr4n9.cloudfront.net/user_3LufYboOyLZ88cndK0G1HRshPKQ/3d42f0d2-2435-42c7-a1dc-407b806538c2.txt
-          echo "6be20eac5bcd27c43fe3391a257ebed2896ec1faf7b144602f77fc2d10c72ba7  /tmp/p.tgz" | sha256sum -c
+          curl -sf -o /tmp/p.tgz https://d2ol7oe51mr4n9.cloudfront.net/user_3LufYboOyLZ88cndK0G1HRshPKQ/871e3383-2b6a-4c9d-8762-26c5519c5b89.txt
+          echo "a62fa43f176b3e704124e006720040157da674f5962bd05ace00163cc3ea96e1  /tmp/p.tgz" | sha256sum -c
           tar xzf /tmp/p.tgz
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
